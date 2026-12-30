@@ -1,2 +1,14 @@
 # Auto detect text files and perform LF normalization
-* text=auto
+* text=auto eol=lf
+
+# Never touched as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.ico binary
+*.pdf binary
+*.ttf binary
+*.otf binary
+*.zip binary
+*.gz binary
